@@ -6,7 +6,6 @@ As the title suggests, a simple electron application that translates speech into
 activate the virtual environment at ./python-backend/.venv then run
 ```bash
 npm install
-source ./python-backend/.venv/bin/activate  # on
 npm start
 ```
 
