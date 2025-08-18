@@ -1,4 +1,4 @@
-# speech to keybaord input electron app
+# speech to keyboard input electron app
 
 As the title suggests, a simple electron application that translates speech into keystrokes in realtime. 
 
