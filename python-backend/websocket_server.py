@@ -7,7 +7,7 @@ import json, os, sys, pathlib
 if getattr(sys, 'frozen', False):
     exe_dir = pathlib.Path(sys.executable).parent
 else:
-    exe_dir = os.path.join(pathlib.Path(__file__).parent, "dist")
+    exe_dir = pathlib.Path(__file__).parent
 
 MODEL_PATH = os.path.join(exe_dir, 'model')
 model = Model(MODEL_PATH)

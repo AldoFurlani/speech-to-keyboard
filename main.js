@@ -38,7 +38,7 @@ const createOverlay = () => {
   })
 
   overlayWin.setIgnoreMouseEvents(true, { forward: true })
-  overlayWin.loadFile('overlay.html')
+  overlayWin.loadFile('./renderer/overlay.html')
 }
 
 const createControlPanel = () => {
@@ -49,7 +49,7 @@ const createControlPanel = () => {
       preload: path.join(__dirname, 'preload.js')
     }
   })
-  controlWin.loadFile('control.html')
+  controlWin.loadFile('./renderer/control.html')
 }
 
 app.on('window-all-closed', () => {
