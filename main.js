@@ -13,7 +13,7 @@ function startPython() {
   const pyScript = app.isPackaged ? []
   : [path.join(__dirname, "python-backend", "websocket_server.py")]
 
-  pyProc = spawn(pyExe, pyScript)
+  pyProc = spawn(pyExe, pyScript, { stdio: 'inherit' })
 }
 
 const createOverlay = () => {
@@ -21,8 +21,8 @@ const createOverlay = () => {
   const x = Math.round(display.width / 2) - 110
 
   overlayWin = new BrowserWindow({
-    width: 240,
-    height: 240,
+    width: 600,
+    height: 600,
     x,
     y: 0,
     frame: false,
