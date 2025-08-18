@@ -8,8 +8,6 @@ npm install
 npm start
 ```
 
-npm build creates an executable but microphone functionality doesn't work on mac because the binary isn't signed. Would assume the same goes for windows but haven't tried.
-
 
 
 
