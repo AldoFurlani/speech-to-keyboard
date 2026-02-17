@@ -18,7 +18,7 @@ async def audio_handler(websocket):
         if recognizer.AcceptWaveform(audioBuffer):
             text = json.loads(recognizer.Result())['text']
             await websocket.send(text)
-        
+            
         else:
             text = json.loads(recognizer.PartialResult())['partial']
 
